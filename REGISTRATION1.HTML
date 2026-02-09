@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create New Account</title>
+
+<style>
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg,#0f2027,#203a43,#2c5364);
+}
+
+.container{
+    background: rgb(153, 146, 146);
+    padding: 30px;
+    width: 350px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+.container h2{
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2e4b55;
+}
+
+.input-box{
+    margin-bottom: 15px;
+}
+
+.input-box label{
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.input-box input{
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border-radius: 5px;
+    border: 1px solid #b86d6d;
+}
+
+.btn{
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #1e90ff;
+    color: white;
+    font-size: 16px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+.btn:hover{
+    background: #0c6adf;
+}
+
+.login{
+    text-align: center;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+.login a{
+    text-decoration: none;
+    color: #150a44;
+    font-weight: bold;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h2>Create New Account</h2>
+
+    <form>
+        <div class="input-box">
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your name" required>
+        </div>
+
+        <div class="input-box">
+            <label>Email</label>
+            <input type="email" placeholder="Enter your email" required>
+        </div>
+
+        <div class="input-box">
+            <label>Mobile</label>
+            <input type="tel" placeholder="Enter mobile number" required>
+        </div>
+
+        <div class="input-box">
+            <label>Password</label>
+            <input type="password" placeholder="Create password" required>
+        </div>
+
+        <div class="input-box">
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm password" required>
+        </div>
+
+       <center><a href="LOGIN1.HTML"  class="btn">Create Account</a></center><br>
+
+        <div class="login">
+        <h4><a style href="1.html">Shop Now</a></h4>
+
+
+        </div>
+    </form>
+</div> 
+
+</body>
+</html>
